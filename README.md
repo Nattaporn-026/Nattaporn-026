@@ -100,22 +100,6 @@
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Nattaporn-026&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Stats">
-</p>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nattaporn-026&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top Languages">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Nattaporn-026&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak">
-</p>
-
----
-
 ## 🎯 My Goals
 
 - [x] เรียนรู้พื้นฐาน HTML และ CSS
