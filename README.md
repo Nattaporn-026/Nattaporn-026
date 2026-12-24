@@ -5,7 +5,7 @@
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;I](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=6366F1\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub+Profile!;I)'m+an+IT+Student;Learning+Web+Development;Always+Learning+New+Things!" alt="Typing SVG">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;I%27m+an+IT+Student;Learning+Web+Development;Always+Learning+New+Things](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=6366F1\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub+Profile!;I%27m+an+IT+Student;Learning+Web+Development;Always+Learning+New+Things)!" alt="Typing SVG">
 \</p>
 
 \<p align="center">
@@ -40,32 +40,15 @@
 
 ## 🎓 Education
 
-\<table>
-&#x20; \<tr>
-&#x20;   \<td width="20%" align="center">🏫\</td>
-&#x20;   \<td>
-&#x20;     \*\*ปัจจุบัน — ประกาศนียบัตรวิชาชีพ (ปวช.) ชั้นปีที่ 2\*\*
+**ปัจจุบัน — ประกาศนียบัตรวิชาชีพ (ปวช.) ชั้นปีที่ 2**
 
-```
-  - สาขาวิชา: เทคโนโลยีสารสนเทศ
-  - สถานศึกษา: วิทยาลัยเทคนิคกระบี่
-</td>
-```
+- สาขาวิชา: เทคโนโลยีสารสนเทศ
+- สถานศึกษา: วิทยาลัยเทคนิคกระบี่
 
-&#x20; \</tr>
-&#x20; \<tr>
-&#x20;   \<td align="center">📚\</td>
-&#x20;   \<td>
-&#x20;     \*\*พ.ศ. 2567 — ระดับมัธยมศึกษาตอนต้น\*\*
+**พ.ศ. 2567 — ระดับมัธยมศึกษาตอนต้น**
 
-```
-  - โรงเรียนเทศบาล 2 คลองจิหลาด
-  - สำเร็จการศึกษาระดับมัธยมศึกษาปีที่ 3
-</td>
-```
-
-&#x20; \</tr>
-\</table>
+- โรงเรียนเทศบาล 2 คลองจิหลาด
+- สำเร็จการศึกษาระดับมัธยมศึกษาปีที่ 3
 
 ---
 
@@ -100,27 +83,32 @@
 
 ## 🌐 Languages
 
-\<p>
-&#x20; 🇹🇭 \*\*ภาษาไทย\*\* — ภาษาหลัก
-
-🇬🇧 **ภาษาอังกฤษ** — ได้นิดหน่อย
-
-\</p>
+- 🇹🇭 **ภาษาไทย** — ภาษาหลัก
+- 🇬🇧 **ภาษาอังกฤษ** — ได้นิดหน่อย
 
 ---
 
 ## 📜 Certificates & Achievements
 
-\<p align="center">   \<img src="./img/f2.jpg" width="45%" alt="เกียรติบัตรใบที่ 1">   \<img src="./img/f5.jpg" width="45%" alt="เกียรติบัตรใบที่ 2"> \</p>
+\<p align="center">
+&#x20; \<img src="./img/f2.jpg" width="45%" alt="เกียรติบัตรใบที่ 1">
+&#x20; \<img src="./img/f5.jpg" width="45%" alt="เกียรติบัตรใบที่ 2">
+\</p>
 
-\<p align="center">   \<img src="./img/f3.jpg" width="45%" alt="เกียรติบัตรใบที่ 3">   \<img src="./img/f4.jpg" width="45%" alt="เกียรติบัตรใบที่ 4"> \</p>
+\<p align="center">
+&#x20; \<img src="./img/f3.jpg" width="45%" alt="เกียรติบัตรใบที่ 3">
+&#x20; \<img src="./img/f4.jpg" width="45%" alt="เกียรติบัตรใบที่ 4">
+\</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
 \<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=68219010026-design&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&locale=en](https://github-readme-stats.vercel.app/api?username=68219010026-design\&show_icons=true\&theme=tokyonight\&hide_border=true\&border_radius=12\&locale=en)" alt="GitHub Stats">
+&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=68219010026-design&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12](https://github-readme-stats.vercel.app/api?username=68219010026-design\&show_icons=true\&theme=tokyonight\&hide_border=true\&border_radius=12)" alt="GitHub Stats">
+\</p>
+
+\<p align="center">
 &#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=68219010026-design&layout=compact&theme=tokyonight&hide_border=true&border_radius=12](https://github-readme-stats.vercel.app/api/top-langs/?username=68219010026-design\&layout=compact\&theme=tokyonight\&hide_border=true\&border_radius=12)" alt="Top Languages">
 \</p>
 
