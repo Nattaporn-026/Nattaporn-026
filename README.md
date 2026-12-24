@@ -25,9 +25,6 @@
       <br><br>
       เป้าหมายของผมคือการพัฒนาทักษะด้านการเขียนโปรแกรมและการออกแบบเว็บไซต์ให้ดียิ่งขึ้น
     </td>
-    <td width="35%" align="center">
-      <img src="https://skillicons.dev/icons?i=html,css,php,mysql,git,github,vscode&perline=2" alt="My Skills">
-    </td>
   </tr>
 </table>
 
