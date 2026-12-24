@@ -74,12 +74,12 @@
 
 <p align="center">
   <img src="./img/f2.jpg" width="45%" alt="เกียรติบัตรใบที่ 1">
-  <img src="./certificates/certificate-2.jpg" width="45%" alt="เกียรติบัตรใบที่ 2">
+  <img src="./img/f5.jpg" width="45%" alt="เกียรติบัตรใบที่ 1">
 </p>
 
 <p align="center">
-  <img src="./certificates/certificate-3.jpg" width="45%" alt="เกียรติบัตรใบที่ 3">
-  <img src="./certificates/certificate-4.jpg" width="45%" alt="เกียรติบัตรใบที่ 4">
+  <img src="./img/f3.jpg" width="45%" alt="เกียรติบัตรใบที่ 1">
+  <img src="./img/f4.jpg" width="45%" alt="เกียรติบัตรใบที่ 1">
 </p>
 
 ---
