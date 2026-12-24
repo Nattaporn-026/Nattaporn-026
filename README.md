@@ -73,7 +73,7 @@
 ## 📜 เกียรติบัตรและใบประกาศนียบัตร
 
 <p align="center">
-  <img src="./certificates/certificate-1.jpg" width="45%" alt="เกียรติบัตรใบที่ 1">
+  <img src="./img/f2.jpg" width="45%" alt="เกียรติบัตรใบที่ 1">
   <img src="./certificates/certificate-2.jpg" width="45%" alt="เกียรติบัตรใบที่ 2">
 </p>
 
