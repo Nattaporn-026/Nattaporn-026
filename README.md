@@ -1,8 +1,8 @@
 # 👋 สวัสดีครับ ผมชื่อ ณัฐพรษ์ อุดมศรี
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=200&section=header&text=Nattaporn&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Student%20%7C%20Beginner%20Web%20Developer&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,100:7C3AED\&height=200\&section=header\&text=Nattaporn\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=Student%20%7C%20Beginner%20Web%20Developer\&descAlignY=60\&descSize=16)" width="100%" alt="Profile Banner" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=200&section=header&text=Nattaporn&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Student%20%7C%20Beginner%20Web%20Developer&descAlignY=60&descSize=16" width="100%" alt="Profile Banner">
+</p>
 
 ---
 
@@ -20,18 +20,18 @@
 
 ## 💻 ทักษะและเทคโนโลยี
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,php,mysql,git,github,vscode](https://skillicons.dev/icons?i=html,css,php,mysql,git,github,vscode)" alt="My Skills" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,php,mysql,git,github,vscode" alt="My Skills">
+</p>
 
-| เทคโนโลยี    | การใช้งาน                      |
-| ------------ | ------------------------------ |
-| HTML5        | สร้างโครงสร้างเว็บไซต์         |
-| CSS3         | ออกแบบและตกแต่งเว็บไซต์        |
-| PHP          | พัฒนาเว็บไซต์และประมวลผลข้อมูล |
-| MySQL / SQL  | จัดการฐานข้อมูล                |
-| Git / GitHub | จัดเก็บและจัดการโค้ด           |
-| VS Code      | เครื่องมือเขียนโปรแกรม         |
+| เทคโนโลยี | การใช้งาน |
+|---|---|
+| HTML5 | สร้างโครงสร้างเว็บไซต์ |
+| CSS3 | ออกแบบและตกแต่งเว็บไซต์ |
+| PHP | พัฒนาเว็บไซต์และประมวลผลข้อมูล |
+| MySQL / SQL | จัดการฐานข้อมูล |
+| Git / GitHub | จัดเก็บและจัดการโค้ด |
+| VS Code | เครื่องมือเขียนโปรแกรม |
 
 ---
 
@@ -72,7 +72,14 @@
 
 ## 📫 ติดต่อและติดตามผลงาน
 
-\<p align="center">   \<a href="[https://github.com/68219010026-design](https://github.com/68219010026-design)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="mailto\:natthapon282553\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/68219010026-design">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="mailto:natthapon282553@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
 
 ---
 
@@ -80,10 +87,10 @@
 
 > วิธีเรียนรู้การเขียนโปรแกรมที่ดีที่สุด คือการลงมือสร้างผลงานด้วยตัวเอง
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,100:7C3AED\&height=100\&section=footer)" width="100%" alt="Footer Banner" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=100&section=footer" width="100%" alt="Footer Banner">
+</p>
 
-\<p align="center">
-&#x20; ⭐ ขอบคุณที่เข้ามาเยี่ยมชมโปรไฟล์ GitHub ของผมครับ ⭐
-\</p>
+<p align="center">
+  ⭐ ขอบคุณที่เข้ามาเยี่ยมชมโปรไฟล์ GitHub ของผมครับ ⭐
+</p>
